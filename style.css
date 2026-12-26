@@ -1064,6 +1064,39 @@ footer small {
   }
 }
 
+
+
+.modal-content textarea {
+  width: 100%;
+  padding: 13px 14px;
+  margin-top: 6px;
+  background: #090e1d;
+  color: white;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  outline: none;
+  resize: vertical;
+  font: inherit;
+}
+
+.modal-content textarea:focus {
+  border-color: rgba(111, 140, 255, .8);
+  box-shadow: 0 0 0 3px rgba(111, 140, 255, .13);
+}
+
+.modal-content textarea::placeholder {
+  color: #687592;
+}
+
+.modal-content select {
+  cursor: pointer;
+}
+
+.profile .tags {
+  display: inline-block;
+}
+
+
 /* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
