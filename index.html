@@ -281,28 +281,85 @@
   <div class="modal-content">
     <button class="close" onclick="closeModal()">×</button>
     <h2>Create your profile</h2>
-    <form id="profileForm">
-      <label>Name</label>
-      <input type="text" required placeholder="Your name">
+    
+<form id="profileForm">
 
-      <label>Email</label>
-      <input type="email" required placeholder="Your email">
+  <label>Name</label>
+  <input
+    type="text"
+    id="profileName"
+    required
+    placeholder="Your full name"
+  >
 
-      <label>Country</label>
-      <input type="text" required placeholder="Your country">
+  <label>Email</label>
+  <input
+    type="email"
+    id="profileEmail"
+    required
+    placeholder="your@email.com"
+  >
 
-      <label>Plan</label>
-      <select id="plan">
-        <option>STARTER — €4.99/month</option>
-        <option>PRO — €8.99/month</option>
-      </select>
+  <label>Country</label>
+  <input
+    type="text"
+    id="profileCountry"
+    required
+    placeholder="Your country"
+  >
 
-      <button class="btn primary" type="submit">Continue</button>
-    </form>
-    <small>This is a demo form. Registration and payments require a backend.</small>
-  </div>
-</div>
+  <label>Service category</label>
+  <select id="profileCategory" required>
+    <option value="">Select category</option>
+    <option>Web Development</option>
+    <option>Video Editing</option>
+    <option>Graphic Design</option>
+    <option>AI Image Creation</option>
+    <option>Social Media</option>
+    <option>Copywriting</option>
+    <option>AI Audio</option>
+    <option>Digital Marketing</option>
+    <option>AI Automation</option>
+    <option>Other Digital Services</option>
+  </select>
 
+  <label>About your services</label>
+  <textarea
+    id="profileDescription"
+    required
+    maxlength="300"
+    placeholder="Describe your skills and services..."
+    rows="4"
+  ></textarea>
+
+  <label>Starting price (€)</label>
+  <input
+    type="number"
+    id="profilePrice"
+    min="1"
+    max="100000"
+    required
+    placeholder="25"
+  >
+
+  <label>Plan</label>
+  <select id="plan">
+    <option value="STARTER">STARTER — €4.99/month</option>
+    <option value="PRO">PRO — €8.99/month</option>
+  </select>
+
+  <button class="btn primary" type="submit">
+    Publish my profile
+  </button>
+
+</form>
+
+<small>
+  Your profile will be saved locally in this browser.
+</small>
+
+
+   
 <script src="script.js"></script>
 </body>
 </html>
