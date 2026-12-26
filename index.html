@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXTGEN AI — Discover digital talent across Europe.">
+  <title>NEXTGEN AI — Digital Talent Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">NEXTGEN <span>AI</span></a>
+
+  <nav id="navigation">
+    <a href="#talent" data-en="Find Talent" data-ru="Найти специалиста">Find Talent</a>
+    <a href="#tools" data-en="AI Tools" data-ru="AI-инструменты">AI Tools</a>
+    <a href="#how" data-en="How it works" data-ru="Как это работает">How it works</a>
+    <a href="#pricing" data-en="Pricing" data-ru="Тарифы">Pricing</a>
+  </nav>
+
+  <div class="nav-actions">
+    <select id="language" aria-label="Language">
+      <option value="en">EN</option>
+      <option value="ru">RU</option>
+    </select>
+    <button class="btn primary" onclick="openModal()">
+      Create profile
+    </button>
+  </div>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">✦ THE NEXT GENERATION OF DIGITAL TALENT</div>
+
+    <h1>
+      Your skills.<br>
+      Your AI.<br>
+      <span>Your opportunity.</span>
+    </h1>
+
+    <p data-en="Discover creators, designers, developers and AI specialists from across Europe."
+       data-ru="Находи авторов, дизайнеров, разработчиков и AI-специалистов по всей Европе.">
+      Discover creators, designers, developers and AI specialists from across Europe.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#talent" class="btn primary">Explore talent ↗</a>
+      <button class="btn secondary" onclick="openModal()">Create your profile</button>
+    </div>
+
+    <div class="stats">
+      <div><strong>30+</strong><small>European markets</small></div>
+      <div><strong>10</strong><small>Service categories</small></div>
+      <div><strong>100%</strong><small>Direct contact</small></div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="orb"></div>
+    <div class="floating-card card-one">
+      <small>CREATOR COMMUNITY</small>
+      <h3>Europe-wide ✦</h3>
+    </div>
+    <div class="floating-card card-two">
+      <small>YOUR NEXT PROJECT</small>
+      <h3>Starts here ↗</h3>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="categories">
+  <div class="section-heading">
+    <small>EXPLORE SKILLS</small>
+    <h2>Find talent by category</h2>
+    <p>Discover digital specialists for your next project.</p>
+  </div>
+
+  <div class="categories">
+    <a href="#talent" class="category" data-filter="Web Development">
+      <b>⌘</b><h3>Web Development</h3><p>Websites & landing pages</p>
+    </a>
+    <a href="#talent" class="category" data-filter="Video Editing">
+      <b>▶</b><h3>Video Editing</h3><p>Reels, shorts & promos</p>
+    </a>
+    <a href="#talent" class="category" data-filter="Graphic Design">
+      <b>✳</b><h3>Graphic Design</h3><p>Branding & visuals</p>
+    </a>
+    <a href="#talent" class="category" data-filter="AI Image Creation">
+      <b>✧</b><h3>AI Image Creation</h3><p>Images & creative assets</p>
+    </a>
+    <a href="#talent" class="category" data-filter="Social Media">
+      <b>◎</b><h3>Social Media</h3><p>Content & management</p>
+    </a>
+    <a href="#talent" class="category" data-filter="Copywriting">
+      <b>Aa</b><h3>Copywriting</h3><p>Texts & storytelling</p>
+    </a>
+    <a href="#talent" class="category" data-filter="AI Audio">
+      <b>♫</b><h3>AI Audio</h3><p>Voice & sound</p>
+    </a>
+    <a href="#talent" class="category" data-filter="Digital Marketing">
+      <b>↗</b><h3>Digital Marketing</h3><p>Campaigns & growth</p>
+    </a>
+    <a href="#talent" class="category" data-filter="AI Automation">
+      <b>⟳</b><h3>AI Automation</h3><p>Workflows & integrations</p>
+    </a>
+    <a href="#talent" class="category" data-filter="Other Digital Services">
+      <b>＋</b><h3>Other Services</h3><p>Digital skills</p>
+    </a>
+  </div>
+</section>
+
+<section class="section talent-section" id="talent">
+  <div class="section-heading">
+    <small>MEET THE CREATORS</small>
+    <h2>Talent worth discovering</h2>
+    <p>Browse profiles and contact specialists directly.</p>
+  </div>
+
+  <div class="filters">
+    <input id="search" type="search" placeholder="Search specialists...">
+    <select id="categoryFilter">
+      <option value="">All categories</option>
+      <option>Web Development</option>
+      <option>Video Editing</option>
+      <option>Graphic Design</option>
+      <option>AI Image Creation</option>
+      <option>Social Media</option>
+      <option>Copywriting</option>
+      <option>AI Audio</option>
+      <option>Digital Marketing</option>
+      <option>AI Automation</option>
+    </select>
+  </div>
+
+  <div class="profiles" id="profiles">
+
+    <article class="profile" data-category="Web Development">
+      <div class="avatar">A</div>
+      <h3>Alex Morgan</h3>
+      <small>Berlin, Germany</small>
+      <div class="tags">Web Development · Websites</div>
+      <p>I create modern websites and landing pages.</p>
+      <strong>From €80</strong>
+      <a href="mailto:hello@example.com">Contact ↗</a>
+    </article>
+
+    <article class="profile" data-category="Video Editing">
+      <div class="avatar pink">M</div>
+      <h3>Mia Petrova</h3>
+      <small>Riga, Latvia</small>
+      <div class="tags">Video Editing · Reels</div>
+      <p>Professional short videos and social content.</p>
+      <strong>From €15</strong>
+      <a href="mailto:hello@example.com">Contact ↗</a>
+    </article>
+
+    <article class="profile" data-category="Graphic Design">
+      <div class="avatar green">N</div>
+      <h3>Noah Kowalski</h3>
+      <small>Warsaw, Poland</small>
+      <div class="tags">Graphic Design · Branding</div>
+      <p>Brand identities and digital graphics.</p>
+      <strong>From €25</strong>
+      <a href="mailto:hello@example.com">Contact ↗</a>
+    </article>
+
+  </div>
+  <p id="emptyMessage" hidden>No specialists found.</p>
+</section>
+
+<section class="section" id="tools">
+  <div class="section-heading">
+    <small>CREATE MORE WITH AI</small>
+    <h2>AI Tools</h2>
+    <p>Discover tools that help you create digital services.</p>
+  </div>
+
+  <div class="tools">
+    <div class="tool">
+      <h3>ChatGPT</h3>
+      <p>Writing, research and AI assistance.</p>
+      <a href="https://chatgpt.com/" target="_blank" rel="noopener">Explore ↗</a>
+    </div>
+
+    <div class="tool">
+      <h3>Canva</h3>
+      <p>Design, graphics and presentations.</p>
+      <a href="https://www.canva.com/" target="_blank" rel="noopener">Explore ↗</a>
+    </div>
+
+    <div class="tool">
+      <h3>Runway</h3>
+      <p>AI-powered video creation.</p>
+      <a href="https://runwayml.com/" target="_blank" rel="noopener">Explore ↗</a>
+    </div>
+
+    <div class="tool">
+      <h3>Wix</h3>
+      <p>Create websites and online projects.</p>
+      <a href="https://www.wix.com/" target="_blank" rel="noopener">Explore ↗</a>
+    </div>
+  </div>
+  <p class="disclaimer">Some links may be affiliate links. We may earn a commission.</p>
+</section>
+
+<section class="section" id="how">
+  <div class="section-heading">
+    <small>SIMPLE BY DESIGN</small>
+    <h2>How it works</h2>
+  </div>
+
+  <div class="steps">
+    <div><b>01</b><h3>Create your profile</h3><p>Show your skills and portfolio.</p></div>
+    <div><b>02</b><h3>Get discovered</h3><p>Clients browse profiles for free.</p></div>
+    <div><b>03</b><h3>Work directly</h3><p>Agree on payment and projects directly.</p></div>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="section-heading">
+    <small>SIMPLE MEMBERSHIP</small>
+    <h2>Choose your plan</h2>
+    <p>Browsing profiles is always free.</p>
+  </div>
+
+  <div class="pricing">
+    <div class="plan">
+      <h3>STARTER</h3>
+      <div class="price">€4.99 <small>/ month</small></div>
+      <ul>
+        <li>One published profile</li>
+        <li>Up to 5 portfolio items</li>
+        <li>Services and prices</li>
+        <li>Direct contact details</li>
+      </ul>
+      <button class="btn secondary" onclick="openModal('STARTER')">Get started</button>
+    </div>
+
+    <div class="plan featured">
+      <span class="popular">POPULAR</span>
+      <h3>PRO</h3>
+      <div class="price">€8.99 <small>/ month</small></div>
+      <ul>
+        <li>Everything in Starter</li>
+        <li>Up to 20 portfolio items</li>
+        <li>Featured placement</li>
+        <li>Profile statistics</li>
+        <li>PRO badge</li>
+      </ul>
+      <button class="btn primary" onclick="openModal('PRO')">Choose Pro</button>
+    </div>
+  </div>
+
+  <p class="disclaimer">Demo pricing. Online payments are not connected yet.</p>
+</section>
+
+<section class="section">
+  <div class="cta">
+    <h2>Ready to show your skills?</h2>
+    <p>Join NEXTGEN AI and connect with clients across Europe.</p>
+    <button class="btn primary" onclick="openModal()">Join NEXTGEN AI ↗</button>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a href="#" class="logo">NEXTGEN <span>AI</span></a>
+  <p>Your Skills. Your AI. Your Opportunity.</p>
+  <small>© 2026 NEXTGEN AI</small>
+</footer>
+
+<div class="modal" id="profileModal">
+  <div class="modal-content">
+    <button class="close" onclick="closeModal()">×</button>
+    <h2>Create your profile</h2>
+    <form id="profileForm">
+      <label>Name</label>
+      <input type="text" required placeholder="Your name">
+
+      <label>Email</label>
+      <input type="email" required placeholder="Your email">
+
+      <label>Country</label>
+      <input type="text" required placeholder="Your country">
+
+      <label>Plan</label>
+      <select id="plan">
+        <option>STARTER — €4.99/month</option>
+        <option>PRO — €8.99/month</option>
+      </select>
+
+      <button class="btn primary" type="submit">Continue</button>
+    </form>
+    <small>This is a demo form. Registration and payments require a backend.</small>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
